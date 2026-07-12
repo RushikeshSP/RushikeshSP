@@ -46,9 +46,17 @@ I work mainly with **Ruby, Python, SQL, Kibana, RabbitMQ, and CLI-based tooling*
 
 ## 🌟 Featured Projects
 
-- 🚀 [Xplore With Rushi - YouTube Channel](https://www.youtube.com/@xplorewithrushi) — AI, space, science, and innovation through faceless storytelling
-- 🔍 [Web Scraper CLI Tool](https://github.com/rushikeshsp/web-scraper-cli) — Structured data extraction using Ruby CLI
-- 📊 [EDA with Python](https://github.com/rushikeshsp/eda-python) — Exploratory Data Analysis notebooks from my data science journey
+- 🤖 AI Website Summarizer
+  > An AI-powered web application built with Python, Gradio, and Gemini/OpenAI APIs that extracts and summarizes website content.
+
+- 🔍 Web Scraper CLI Tool
+  > A Ruby-based command-line application for extracting structured data from websites with configurable scraping workflows.
+
+- 📊 Exploratory Data Analysis with Python
+  > Collection of EDA notebooks demonstrating data cleaning, visualization, and statistical analysis using Pandas, NumPy, and Matplotlib.
+
+- 🧠 LLM Projects
+  > A growing collection of hands-on Generative AI projects, including prompt engineering, AI applications, RAG, and automation using modern LLMs.
 
 ---
 
