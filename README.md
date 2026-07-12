@@ -1,16 +1,33 @@
 # Hi, I'm Rushikesh Pokharkar 👋
 
-I’m a **Software Engineer II at PromptCloud** with hands-on experience in **backend development, web scraping, automation, and distributed systems**.
+### Software Engineer II @ PromptCloud | AI & ML Enthusiast | M.S. Computer Science (AI & ML)
 
-I work mainly with **Ruby, Python, SQL, Kibana, RabbitMQ, and CLI-based tooling**, and I’m currently growing into the world of **Data Science, Machine Learning, and AI engineering**.
+I'm a **Software Engineer II at PromptCloud** with experience in **backend development, large-scale web scraping, automation, and distributed systems**.
+
+Over the past few years, I've built reliable data extraction pipelines, automated workflows, and backend solutions using **Ruby, Python, SQL, RabbitMQ, Kibana, and Linux**.
+
+I'm currently pursuing my **Master of Science in Computer Science (Artificial Intelligence & Machine Learning)** while building hands-on projects in **Machine Learning, Generative AI, and Data Science**.
 
 > *Coding is my craft, but curiosity is my fuel.*
 
 ---
 
-## 🛠️ Tech Stack
+# 🚀 What I Do
+
+- 🔍 Large-scale Web Scraping
+- ⚙️ Backend Development
+- 🤖 Workflow Automation
+- 📦 Distributed Systems
+- 📊 Data Analytics
+- 🧠 Machine Learning
+- ✨ Generative AI Applications
+
+---
+
+# 🛠️ Tech Stack
 
 ### Languages
+
 ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat&logo=ruby&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
@@ -18,14 +35,17 @@ I work mainly with **Ruby, Python, SQL, Kibana, RabbitMQ, and CLI-based tooling*
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
-### Tools & Platforms
-![Kibana](https://img.shields.io/badge/Kibana-E8478B?style=flat&logo=elastic&logoColor=white)
+### Backend & Tools
+
+![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat&logo=ruby&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)
+![Kibana](https://img.shields.io/badge/Kibana-E8478B?style=flat&logo=elastic&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
-### Data Science & ML Learning
+### AI • ML • Data Science
+
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
@@ -34,78 +54,97 @@ I work mainly with **Ruby, Python, SQL, Kibana, RabbitMQ, and CLI-based tooling*
 
 ---
 
-## 🚀 What I Do
+# 🌟 Featured Projects
 
-- Backend development and workflow automation
-- Large-scale web scraping and data extraction
-- Distributed systems and queue-based processing
-- CLI tools for repeatable engineering workflows
-- Learning data analytics, machine learning, and AI systems
+### 🤖 AI Website Summarizer
+
+An AI-powered web application built using **Python**, **Gradio**, and **LLMs** that extracts and summarizes website content.
 
 ---
 
-## 🌟 Featured Projects
+### 🔍 Web Scraper CLI
 
-- 🤖 AI Website Summarizer
-  > An AI-powered web application built with Python, Gradio, and Gemini/OpenAI APIs that extracts and summarizes website content.
-
-- 🔍 Web Scraper CLI Tool
-  > A Ruby-based command-line application for extracting structured data from websites with configurable scraping workflows.
-
-- 📊 Exploratory Data Analysis with Python
-  > Collection of EDA notebooks demonstrating data cleaning, visualization, and statistical analysis using Pandas, NumPy, and Matplotlib.
-
-- 🧠 LLM Projects
-  > A growing collection of hands-on Generative AI projects, including prompt engineering, AI applications, RAG, and automation using modern LLMs.
+A Ruby CLI application for extracting structured data from websites with configurable scraping workflows.
 
 ---
 
-## 📚 Currently Learning
+### 📊 Exploratory Data Analysis
 
-- Python for data science
-- SQL and analytics
-- Data visualization
-- Machine learning fundamentals
-- AI-driven problem solving
+A collection of Python notebooks covering:
 
----
-
-## 🔗 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pokharkar-rs/)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/Ruship_91)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/pokharkar_rs/)
+- Data Cleaning
+- Visualization
+- Statistical Analysis
+- Feature Engineering
 
 ---
 
-## 📊 GitHub Stats
+# 📚 Currently Learning
 
-<table align="center">
-  <tr>
-    <td>
-      <img align="center" src="https://github-readme-stats.vercel.app/api?username=rushikeshsp&show_icons=true&theme=radical&locale=en" alt="GitHub Stats" />
-    </td>
-    <td>
-      <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=rushikeshsp&show_icons=true&locale=en&layout=compact&theme=radical" alt="Top Languages" />
-    </td>
-  </tr>
-</table>
-
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=rushikeshsp&theme=radical" alt="GitHub Streak" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rushikeshsp&theme=radical" alt="Profile Summary" />
-    </td>
-  </tr>
-</table>
+- Machine Learning
+- Deep Learning
+- Data Structures & Algorithms
+- Data Visualization
+- Generative AI
+- LangChain
+- LLM Applications
+- Vector Databases
+- AI Agents
 
 ---
 
-![Visitor Badge](https://komarev.com/ghpvc/?username=rushikeshsp&label=Profile%20views&color=0e75b6&style=flat)
+# 📊 GitHub Analytics
 
-Thanks for visiting my profile ✨
+<p align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=rushikeshsp&show_icons=true&theme=radical&count_private=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rushikeshsp&layout=compact&theme=radical"/>
+</p>
+
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=rushikeshsp&theme=radical"/>
+</p>
+
+<p align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rushikeshsp&theme=radical"/>
+</p>
+
+---
+
+# 📈 Contribution Graph
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=rushikeshsp&theme=github-compact"/>
+</p>
+
+---
+
+# 🤝 Let's Connect
+
+<p align="left">
+
+<a href="https://www.linkedin.com/in/pokharkar-rs/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://twitter.com/Ruship_91">
+<img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/pokharkar_rs/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+# 💡 Quote
+
+> *"Stay curious. Keep building. Learn something every day."*
+
+---
+
+![](https://komarev.com/ghpvc/?username=rushikeshsp&label=Profile%20Views&color=blue&style=flat)
+
+⭐ If you find my projects helpful, consider giving them a star!
