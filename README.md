@@ -37,7 +37,6 @@ I'm currently pursuing my **Master of Science in Computer Science (Artificial In
 
 ### Backend & Tools
 
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat&logo=ruby&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)
 ![Kibana](https://img.shields.io/badge/Kibana-E8478B?style=flat&logo=elastic&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
@@ -51,31 +50,34 @@ I'm currently pursuing my **Master of Science in Computer Science (Artificial In
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![Gradio](https://img.shields.io/badge/Gradio-F97316?style=flat&logo=gradio&logoColor=white)
 
 ---
 
 # 🌟 Featured Projects
 
-### 🤖 AI Website Summarizer
+### 📦 [Shipment-Desk](https://github.com/RushikeshSP/Shipment-Desk)
 
-An AI-powered web application built using **Python**, **Gradio**, and **LLMs** that extracts and summarizes website content.
-
----
-
-### 🔍 Web Scraper CLI
-
-A Ruby CLI application for extracting structured data from websites with configurable scraping workflows.
+Sorts shipment problem reports with **LangChain**, works out the compensation and drafts the reply to the customer or manager.
 
 ---
 
-### 📊 Exploratory Data Analysis
+### 🎤 [InterviewIQ](https://github.com/RushikeshSP/InterviewIQ)
 
-A collection of Python notebooks covering:
+An AI mock interview coach that scores your answers and gives feedback, built with **Python**, **LLM tool calling** and **Gradio**.
 
-- Data Cleaning
-- Visualization
-- Statistical Analysis
-- Feature Engineering
+---
+
+### ⚔️ [AI-Model-Arena](https://github.com/RushikeshSP/AI-Model-Arena)
+
+Sends one prompt to two AI models through **OpenRouter** and **Gemini** and shows the answers side by side.
+
+---
+
+### 🤖 [AI-Website-Summarizer](https://github.com/RushikeshSP/AI-Website-Summarizer)
+
+An AI-powered web application built using **Python**, **Gradio**, and **Gemini** that extracts and summarizes website content.
 
 ---
 
@@ -96,9 +98,9 @@ A collection of Python notebooks covering:
 # 📊 GitHub Analytics
 
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=rushikeshsp&show_icons=true&theme=radical&count_private=true"/>
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rushikeshsp&theme=radical"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rushikeshsp&layout=compact&theme=radical"/>
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rushikeshsp&theme=radical"/>
 </p>
 
 <p align="center">
